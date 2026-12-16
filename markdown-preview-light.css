@@ -1,0 +1,57 @@
+/* Forces the built-in Markdown preview to stay light, regardless of the
+   active VS Code color theme. VS Code's markdown preview stylesheet is
+   driven by CSS custom properties set on <body> per theme kind
+   (vscode-light / vscode-dark / vscode-high-contrast /
+   vscode-high-contrast-light); overriding those properties for the dark
+   and high-contrast cases makes the preview render with light colors even
+   under a dark editor theme. */
+
+body.vscode-dark,
+body.vscode-high-contrast {
+    --vscode-editor-background: #ffffff;
+    --vscode-editor-foreground: #1e1e1e;
+    --vscode-foreground: #1e1e1e;
+    --vscode-textLink-foreground: #0366d6;
+    --vscode-textLink-activeForeground: #005cc5;
+    --vscode-textBlockQuote-background: #f6f8fa;
+    --vscode-textBlockQuote-border: #dfe2e5;
+    --vscode-textCodeBlock-background: #f6f8fa;
+    --vscode-textPreformat-foreground: #1e1e1e;
+    --vscode-textSeparator-foreground: #d1d5da;
+
+    background-color: #ffffff !important;
+    color: #1e1e1e !important;
+}
+
+body.vscode-dark a,
+body.vscode-high-contrast a {
+    color: #0366d6 !important;
+}
+
+body.vscode-dark code,
+body.vscode-dark pre,
+body.vscode-high-contrast code,
+body.vscode-high-contrast pre {
+    background-color: #f6f8fa !important;
+    color: #1e1e1e !important;
+}
+
+body.vscode-dark blockquote,
+body.vscode-high-contrast blockquote {
+    background-color: #f6f8fa !important;
+    border-left-color: #dfe2e5 !important;
+    color: #1e1e1e !important;
+}
+
+body.vscode-dark table th,
+body.vscode-dark table td,
+body.vscode-high-contrast table th,
+body.vscode-high-contrast table td {
+    border-color: #d1d5da !important;
+}
+
+body.vscode-dark hr,
+body.vscode-high-contrast hr {
+    border-color: #d1d5da !important;
+    background-color: #d1d5da !important;
+}

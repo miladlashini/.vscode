@@ -1,0 +1,10 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "panel",
+    "explorer.confirmDelete": false,
+    "markdown.styles": [
+        ".vscode/markdown-preview-light.css"
+    ],
+    "claudeCode.hideOnboarding": true
+}
